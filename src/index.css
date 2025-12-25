@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+:root {
+  --accent-hue: 155;
+
+  --background-color: hsl(var(--accent-hue) 84% 95%);
+  --background-contrast: hsl(var(--accent-hue) 84% 90%);
+  --background-contrast-alpha: hsl(var(--accent-hue) 84% 90% / 0.6);
+  --background-input: hsl(var(--accent-hue) 39% 88%);
+  --border-input: hsl(var(--accent-hue) 58% 80%);
+
+  --text-color: hsl(var(--accent-hue) 24% 30%);
+  --text-color-light: hsl(var(--accent-hue) 10% 59%);
+  --text-color-low-contrast: hsl(var(--accent-hue) 35% 75%);
+
+  --accent-color: hsl(var(--accent-hue) 30% 60%);
+  --accent-color-strong: hsl(var(--accent-hue) 30% 50%);
+  --text-on-accent: #ffffff;
+
+  --light-button-color: hsl(var(--accent-hue), 36%, 60%);
+  --light-button-text-color: hsl(var(--accent-hue), 30%, 85%);
+  --dark-button-color: hsl(var(--accent-hue), 45%, 80%);
+  --dark-button-text-color: hsl(var(--accent-hue), 40%, 70%);
+
+  --dark-button-color-selected: hsl(var(--accent-hue), 50%, 70%);
+  --dark-button-text-color-selected: hsl(var(--accent-hue), 30%, 40%);
+  --dark-button-disactivated-color: hsl(var(--accent-hue), 10%, 70%);
+  --dark-button-disactivated-text-color: hsl(var(--accent-hue), 10%, 40%);
+
+
+  font-family: "Funnel Display", "Onest", "Vazirmatn", "Noto Sans JP",
+    "Noto Sans KR", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--text-color);
+  background-color: var(--background-color);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--background-color);
+  overscroll-behavior: none;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100dvh;
+  color: var(--text-color);
+  background: var(--background-color);
+  overscroll-behavior: none;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+#root {
+  min-height: 100dvh;
+  background: var(--background-color);
+}
+
+body.dark-mode {
+  --background-color: hsl(var(--accent-hue) 84% 5%);
+  --background-contrast: hsl(var(--accent-hue) 84% 3%);
+  --background-contrast-alpha: hsl(var(--accent-hue) 84% 2% / 0.6);
+  --background-input: hsl(var(--accent-hue) 39% 12%);
+  --border-input: hsl(var(--accent-hue) 58% 15%);
+
+  --text-color: hsl(var(--accent-hue) 24% 74%);
+  --text-color-light: hsl(var(--accent-hue) 10% 41%);
+  --text-color-low-contrast: hsl(var(--accent-hue) 35% 25%);
+
+  --accent-color: hsl(var(--accent-hue) 23% 37%);
+  /* --accent-color-strong: hsl(var(--accent-hue) 30% 45%); */
+  --text-on-accent: #ffffff;
+
+  --light-button-color: hsl(var(--accent-hue), 36%, 40%);
+  --light-button-text-color: hsl(var(--accent-hue), 30%, 15%);
+  --dark-button-color: hsl(var(--accent-hue), 45%, 15%);
+  --dark-button-text-color: hsl(var(--accent-hue), 30%, 30%);
+
+  --dark-button-disactivated-color: hsl(var(--accent-hue), 10%, 15%);
+  --dark-button-disactivated-text-color: hsl(var(--accent-hue), 10%, 30%);
+  --dark-button-color-selected: hsl(var(--accent-hue), 50%, 23%);
+  --dark-button-text-color-selected: hsl(var(--accent-hue), 30%, 65%);
+
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+/* 
+body.results-mode {
+  --background-color: hsl(var(--accent-hue) 84% 8%);
+  --background-contrast: hsl(var(--accent-hue) 84% 12%);
+  --background-contrast-alpha: hsl(var(--accent-hue) 84% 10% / 0.6);
+  --background-input: hsl(var(--accent-hue) 39% 16%);
+  --border-input: hsl(var(--accent-hue) 58% 20%);
+  --text-color: hsl(var(--accent-hue) 24% 74%);
+  --text-color-light: hsl(var(--accent-hue) 10% 58%);
+  --text-color-low-contrast: hsl(var(--accent-hue) 35% 30%);
+  --accent-color: hsl(var(--accent-hue) 23% 37%);
+  --accent-color-strong: hsl(var(--accent-hue) 23% 30%);
+  --text-on-accent: #ffffff;
+} */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
